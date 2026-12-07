@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+:root {
+  --color-background: #F5F1E5;
+  --color-surface: #FAF7EF;
+  --color-primary: #A38B59;
+  --color-primary-dark: #8C7348;
+  --color-heading: #795638;
+  --color-accent: #AC6944;
+  --color-accent-hover: #925536;
+  --color-sage: #A1A58D;
+  --color-text: #29271F;
+  --color-text-muted: #756E60;
+  --color-border: #C7B795;
+  --color-ornament: #B5A582;
+  --color-white: #FFFCF5;
+  --color-shadow: rgba(82, 62, 32, 0.10);
+
+  --font-brand: 'Cinzel', Georgia, serif;
+  --font-heading: 'Libre Baskerville', Georgia, serif;
+  --font-body: 'Lato', Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    background-color: var(--color-background);
+    color: var(--color-text);
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--color-background);
+    color: var(--color-text);
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    color: var(--color-heading);
+  }
+}
+
+.brand-logo,
+.section-heading,
+.font-brand {
+  font-family: var(--font-brand);
+  font-weight: 500;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+  font-weight: 400;
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Primary Heritage Terracotta Button */
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-white);
+  border: 1px solid var(--color-primary);
+  border-radius: 4px;
+  padding: 12px 20px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  transition: background-color 220ms ease, border-color 220ms ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: var(--color-accent-hover);
+}
+
+/* Secondary Antique Gold Outlined Button */
+.btn-secondary {
+  background: transparent;
+  color: var(--color-heading);
+  border: 1px solid var(--color-primary);
+  border-radius: 4px;
+  padding: 11px 18px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  transition: background-color 220ms ease, border-color 220ms ease;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: rgba(163, 139, 89, 0.10);
+  border-color: var(--color-primary-dark);
+}
+
+/* Ornamental Double-Layer Gold Card Surface (GPU-composited transform/border only) */
+.heritage-card {
+  position: relative;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  box-shadow: 0 6px 20px -6px var(--color-shadow);
+  transition: transform 220ms ease, border-color 220ms ease;
+}
+
+.heritage-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary);
+}
+
+/* Zero-DOM-node CSS corner brackets matching traditional heritage card frames */
+.heritage-card-corners {
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Cpath d='M1 27V13C1 9.5 4 7 7 7C7 4 9.5 1 13 1H27' stroke='%23A38B59' stroke-width='1.4'/%3E%3Cpath d='M5 27V14C5 12 7 10.5 9.5 10.5C10.5 7.5 12 5 14 5H27' stroke='%23B5A582' stroke-width='0.9'/%3E%3Ccircle cx='9.5' cy='9.5' r='1.3' fill='%23A38B59'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Cg transform='translate(28,0) scale(-1,1)'%3E%3Cpath d='M1 27V13C1 9.5 4 7 7 7C7 4 9.5 1 13 1H27' stroke='%23A38B59' stroke-width='1.4'/%3E%3Cpath d='M5 27V14C5 12 7 10.5 9.5 10.5C10.5 7.5 12 5 14 5H27' stroke='%23B5A582' stroke-width='0.9'/%3E%3Ccircle cx='9.5' cy='9.5' r='1.3' fill='%23A38B59'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Cg transform='translate(0,28) scale(1,-1)'%3E%3Cpath d='M1 27V13C1 9.5 4 7 7 7C7 4 9.5 1 13 1H27' stroke='%23A38B59' stroke-width='1.4'/%3E%3Cpath d='M5 27V14C5 12 7 10.5 9.5 10.5C10.5 7.5 12 5 14 5H27' stroke='%23B5A582' stroke-width='0.9'/%3E%3Ccircle cx='9.5' cy='9.5' r='1.3' fill='%23A38B59'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'%3E%3Cg transform='translate(28,28) scale(-1,-1)'%3E%3Cpath d='M1 27V13C1 9.5 4 7 7 7C7 4 9.5 1 13 1H27' stroke='%23A38B59' stroke-width='1.4'/%3E%3Cpath d='M5 27V14C5 12 7 10.5 9.5 10.5C10.5 7.5 12 5 14 5H27' stroke='%23B5A582' stroke-width='0.9'/%3E%3Ccircle cx='9.5' cy='9.5' r='1.3' fill='%23A38B59'/%3E%3C/g%3E%3C/svg%3E");
+  background-position: top left, top right, bottom left, bottom right;
+  background-repeat: no-repeat;
+  background-size: 24px 24px;
+}
+
+/* Isolate fixed decorative margin layer onto GPU */
+.botanical-margins-layer {
+  contain: layout style paint;
+  transform: translateZ(0);
+}
+
+/* Subtle custom scrollbar matching warm ivory & antique gold */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
